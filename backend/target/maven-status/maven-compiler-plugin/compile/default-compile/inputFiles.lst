@@ -1,0 +1,10 @@
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\model\User.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\model\ERole.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\ChatApplication.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\dto\UserDTO.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\security\services\UserDetailsImpl.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\model\Message.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\dto\MessageDTO.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\repository\UserRepository.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\model\Role.java
+D:\___developement\chat-app\backend\src\main\java\com\chatapp\security\jwt\JwtUtils.java

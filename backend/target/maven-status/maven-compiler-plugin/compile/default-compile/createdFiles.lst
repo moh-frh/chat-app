@@ -1,0 +1,10 @@
+com\chatapp\model\Message.class
+com\chatapp\dto\MessageDTO.class
+com\chatapp\security\jwt\JwtUtils.class
+com\chatapp\repository\UserRepository.class
+com\chatapp\model\Role.class
+com\chatapp\model\User.class
+com\chatapp\dto\UserDTO.class
+com\chatapp\model\ERole.class
+com\chatapp\security\services\UserDetailsImpl.class
+com\chatapp\ChatApplication.class
